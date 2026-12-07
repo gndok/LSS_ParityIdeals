@@ -34,7 +34,7 @@ The ***parity binomial edge ideal*** of a graph $`G`$ is
 
 ## Running the code
 
-You’ll need Git and Macaulay2 installed. You can find an installation guide for Macaulay2 [here](https://github.com/Macaulay2/M2/wiki). On macOS, open Terminal. On Linux, open your usual terminal. On Windows, open your WSL distribution and use Git and Macaulay2 from within WSL. I'm running Debian 13.5 on WSL, but this should work for all distributions. 
+You’ll need Git and Macaulay2 installed. You can find an installation guide for Macaulay2 [here](https://github.com/Macaulay2/M2/wiki). On macOS, open Terminal. On Linux, open your usual terminal. On Windows, open your WSL distribution and use Git and Macaulay2 from within WSL.
 
 From there, run these commands:
 ```sh
@@ -47,7 +47,7 @@ M2 --script LSSParity.m2
 The script runs six examples and prints a `PASS` message for each one.
 If all checks pass, the last line reads `All examples passed! :)`.
 
-*Verified with Macaulay2 1.24.11.*
+*Verified with Macaulay2 1.24.11 on Debian 13.5 under WSL.*
 ## Example using $`C_3`$
 
 Start `M2` in the same folder and enter the generators of $`C_3`$ in order:
