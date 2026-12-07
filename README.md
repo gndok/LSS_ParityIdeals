@@ -34,11 +34,12 @@ The ***parity binomial edge ideal*** of a graph $`G`$ is
 
 ## Running the code
 
-You’ll need Git and Macaulay2 installed. You can find an installation guide for Macaulay2 [here](https://github.com/Macaulay2/M2/wiki). Open a terminal and run these commands.
+You’ll need Git and Macaulay2 installed. You can find an installation guide for Macaulay2 [here](https://github.com/Macaulay2/M2/wiki). On macOS, open Terminal. On Linux, open your usual terminal. On Windows, open your WSL distribution and use Git and Macaulay2 from within WSL. From there, run these commands:
 
 ```sh
-git clone https://github.com/gndok/LSS_ParityIdeals.git
-cd LSS_ParityIdeals
+cd ~ &&
+git clone https://github.com/gndok/LSS_ParityIdeals.git &&
+cd LSS_ParityIdeals &&
 M2 --script LSSParity.m2
 ```
 
