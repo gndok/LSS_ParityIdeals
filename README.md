@@ -10,7 +10,7 @@ We define the radical of an ideal and complete intersections as usual, where the
 \sqrt I = \{r \in R \mid r^n \in I \text{ for some } n\ge 1\in \mathbb{Z}\}
 ```
 
-We can also say that an ideal $`I`$ is radical if its quotient ring $`R/I`$ is **reduced***, i.e., it contains no nonzero nilpotent elements. We say that an ideal is a **complete intersection*** when the height is equal to the minimal number of generators. In Macaulay2, `codim` gives us the height. 
+We can also say that an ideal $`I`$ is radical if its quotient ring $`R/I`$ is ***reduced***, i.e., it contains no nonzero nilpotent elements. We say that an ideal is a ***complete intersection*** when the height is equal to the minimal number of generators. In Macaulay2, `codim` gives us the height. 
 
 Let $`G=(V,E)`$ be a simple undirected graph with vertices $`V=\{1,\ldots,n\}`$, and let $`\mathbb{K}`$ be a field. Here, as normal we define an edge $`\{i,j\}`$ as an unordered pair of distinct vertices in some edge set $`E`$. We define the ***degree*** of a vertex is the number of edges that meet it. Also, a graph is ***bipartite*** if its vertices/vertex set can be partitioned into two disjoint subsets such that no two vertices within the same set are adjacent.
 ### Lovász–Saks–Schrijver ideals
